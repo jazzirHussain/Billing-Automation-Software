@@ -1,0 +1,16 @@
+html,
+body,
+#root{
+  width: 100%;
+  height: 100%;
+}
+.App{
+  height: 100vh;
+  max-height: 100vh;
+  display: flex;
+}
+
+a{
+  color: unset;
+  text-decoration: none;
+}

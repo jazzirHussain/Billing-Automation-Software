@@ -1,0 +1,27 @@
+# Lock files
+package-lock.json
+
+# Editor settings
+.vscode/
+
+# Images
+architecture.png
+
+# Node modules for all folders (client, server, etc.)
+*/node_modules
+
+# Production build
+*/build
+
+# Environment files
+*/.env
+*/.env.development
+*/.env.production
+
+# Debug log files
+*/npm-debug.log*
+*/yarn-debug.log*
+*/yarn-error.log*
+
+# Ignore lock file inside subdirectories
+*/package-lock.json
