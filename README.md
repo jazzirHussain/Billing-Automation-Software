@@ -11,7 +11,7 @@
 
 ---
 
-## 👨‍💻 Hirer's Perspective: Technical Deep Dive
+## 👨‍💻 Technical Deep Dive
 
 This project demonstrates a high level of proficiency in building production-ready web applications. Below are the key technical architectural decisions and implementations:
 
